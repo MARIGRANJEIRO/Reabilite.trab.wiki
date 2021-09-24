@@ -1,3 +1,3 @@
-O projeto Reabilite.trab objetiva a reabilitação neuromuscular de pacientes e que possuem deficiência motora.
-Neste projeto o paciente possui um suporte corporal pelo sistema, onde a gravidade é a chave das seções e possibilitando que isso aconteça.
-Contudo, o treino vai depender de cada paciente e sua necessidade. o aparelho dispõe de cadastro e dados dos pacientes, podendo assim um treino individualizado, gerando também um acompanhamento e evolução do paciente.
+O projeto Reabilite.trab objetiva a reabilitação neuromuscular de pacientes e que possuem deficiência motora. Tendo como base um algoritmo para a utilização das maquinas de reabilitação (lokomat e zero g).
+
+Neste projeto o paciente possui um suporte corporal pelo sistema, onde a gravidade(simula a gravidade em zero) é a chave das seções e possibilitando que isso aconteça. Contudo, o treino vai depender de cada paciente e sua necessidade. o aparelho dispõe de cadastro e dados dos pacientes, podendo assim um treino individualizado, gerando também um acompanhamento e evolução do paciente.
